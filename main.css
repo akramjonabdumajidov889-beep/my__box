@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(45deg, #3bd1dc, #5b86e5);
+    font-family: sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #1e88e5;
+    gap: 20px;
+    padding: 10px;
+    font-weight: 200;
+    letter-spacing: 2px;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+}
+
+/* Form */
+.box {
+    padding: 20px;
+    width: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    justify-content: center;
+}
+
+.main__form {
+    background: linear-gradient(90deg, #fff, #1e88e5);
+    width: 400px;
+    height: 400px;
+    padding: 20px;
+    margin: auto;
+    border-radius: 1rem;
+    border: 1px solid #ddd;
+    transition: 0.3s
+}
+
+.main__form input {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    padding: 6px;
+    border-radius: 1rem;
+    color: #797979;
+    width: 100%;
+    border: 1px solid #ddd;
+}
+
+.main__form label {
+    color: #333;
+    font-size: 20px;
+}
+
+.button {
+    background: linear-gradient(135deg, #1e88e5, #fff);
+    border: none;
+    margin-top: 25px;
+    width: 100%;
+    padding: 16px 16px;
+    border-radius: 1rem;
+    color: #ddd;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    color: #1e88e5;
+}
+
+/* Planshet uchun: 768px gacha */
+@media (max-width: 768px) {
+    .main__form {
+        width: 80%;       /* Desktop 400px → Planshet 80% */
+        height: auto;     /* balandlik avtomatik */
+        padding: 15px;
+    }
+
+    .main__form input {
+        padding: 8px;     /* input ichki bo‘shligi biroz kattaroq */
+    }
+
+    .main__form label {
+        font-size: 18px;  /* planshet uchun kichikroq */
+    }
+
+    .button {
+        padding: 14px;
+        font-size: 14px;
+    }
+
+    .box {
+        grid-template-columns: 1fr;  /* grid 3→1 column */
+        gap: 15px;
+        justify-items: center;
+    }
+}
+
+/* Telefon uchun: 480px gacha */
+@media (max-width: 480px) {
+    .main__form {
+        width: 95%;      /* telefon ekranini to‘liq qoplaydi */
+        padding: 10px;
+    }
+
+    .main__form input {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .main__form label {
+        font-size: 16px;
+    }
+
+    .button {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .box {
+        grid-template-columns: 1fr;  /* telefon ham 1 column */
+        gap: 10px;
+    }
+
+    .container {
+        gap: 15px;        /* elementlar orasidagi bo‘shliqni kamaytirish */
+        padding: 10px;
+        margin-bottom: 20px;
+    }
+}
